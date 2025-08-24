@@ -1,0 +1,11 @@
+{
+  "telegram_api_id": "YOUR_API_ID",
+  "telegram_api_hash": "YOUR_API_HASH",
+  "chat_name": "ExampleChatName",
+  "output_format": "json",
+  "output_folder": "./output",
+  "last_read_message_id": 0,
+  "openai_api_key": "YOUR_OPENAI_API_KEY",
+  "summarize_output": false,
+  "summarization_chunk_size": 1500
+}

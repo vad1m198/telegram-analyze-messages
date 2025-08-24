@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.venv
+venv/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Output
+output/
+*.log
+
+examples
+run.bat
+ACTIVITY.md
+PLAN.md
+GEMINI.md
+
+config.json
+
+creads.txt
+Product Requirements Document.md
+prompt.txt
+anon.session
